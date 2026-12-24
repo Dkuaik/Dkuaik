@@ -1,76 +1,35 @@
-<div align="center">
-
 # Enrique Ríos Flores
 
-**AI Engineer · Data Science · Automatización**
+**AI Engineer · LLM systems and infrastructure**
 
-<sub>Físico-matemático que convierte problemas complejos en sistemas de IA reproducibles y listos para producción.</sub>
+Mexico City · [dkuaik.dev](https://dkuaik.dev) · [LinkedIn](https://www.linkedin.com/in/enrqriosf/) · [Email](mailto:enrq.rios.f@gmail.com)
 
-<br />
+I design and deploy multi-agent systems, and I run the infrastructure underneath them: open-weight models served with vLLM, on-premise Kubernetes clusters and an API gateway in front. My background is in physics and mathematics (Instituto Politécnico Nacional, ESFM).
 
-<a href="https://www.linkedin.com/in/enrqriosf/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:enrq.rios.f@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+### What I work on
 
-</div>
+- **Multi-agent systems:** orchestration with CrewAI and LangGraph, and tools exposed through the Model Context Protocol (MCP)
+- **Agentic RAG:** embeddings, graph databases (Neo4j) and context management
+- **LLM serving:** Llama, DeepSeek and Qwen on vLLM
+- **Infrastructure:** bare-metal Linux servers, Kubernetes, Docker and Kong API Gateway
+- **Computer vision:** multimodal pipelines with YOLO and Gemini
 
-<br />
+### Selected repositories
 
-### Enfoque
+| Repository | What it is |
+| --- | --- |
+| [portfolio](https://github.com/Dkuaik/portfolio) | Source of dkuaik.dev, in English and Spanish. Astro 5, React 19, Tailwind CSS 4 |
+| [GreenGP](https://github.com/Dkuaik/GreenGP) | Genetic programming that evolves mathematical expressions to fit data. Python, NumPy |
+| [html-pdf-microsaas](https://github.com/Dkuaik/html-pdf-microsaas) | HTTP API that turns HTML into PDF. FastAPI, WeasyPrint, Docker |
+| [projecteuler](https://github.com/Dkuaik/projecteuler) | Project Euler solutions in Python, with tests for the shared helpers |
 
-Diseño sistemas donde la IA es una pieza confiable, no una caja negra: arquitectura limpia, métricas medibles y despliegues reproducibles.
+### Tools
 
-<br />
+Python · FastAPI · SQL · TypeScript · LangGraph · CrewAI · MCP · vLLM · Neo4j · n8n · Docker · Kubernetes · Kong · Linux
 
-### Crecimiento reciente
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Visión por computadora y LLMs multimodales</b><br />
-      <sub>Análisis de video a escala y evaluación sistemática de modelos con métricas de precisión y error.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Infraestructura de IA on-premise</b><br />
-      <sub>Inferencia self-hosted en GPU, gateways de modelos y gestión de recursos para cargas en tiempo real.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Arquitectura de software</b><br />
-      <sub>Arquitectura hexagonal, contratos claros entre capas y desarrollo guiado por pruebas.</sub>
-    </td>
-    <td valign="top">
-      <b>Automatización con IA</b><br />
-      <sub>Flujos que combinan datos deterministas con análisis de LLMs para apoyar decisiones de negocio.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Integración de agentes</b><br />
-      <sub>Servidores MCP que conectan asistentes de IA con fuentes de datos empresariales de forma segura.</sub>
-    </td>
-    <td valign="top">
-      <b>Liderazgo y adopción de IA</b><br />
-      <sub>Formación de equipos y definición de estándares para el uso responsable de IA.</sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-### Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,fastapi,nestjs,nextjs,vue,pytorch,sklearn,postgres,mongodb,docker,githubactions,azure,linux&theme=dark" alt="Stack" />
-</p>
-
-<br />
-
-<div align="center">
+Open to projects in agentic systems and AI infrastructure.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dkuaik/Dkuaik/output/github-snake-dark.svg" />
-  <img alt="Contribuciones" src="https://raw.githubusercontent.com/Dkuaik/Dkuaik/output/github-snake.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Dkuaik/Dkuaik/output/github-snake.svg" />
 </picture>
-
-</div>
